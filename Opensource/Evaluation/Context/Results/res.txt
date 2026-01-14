@@ -1,0 +1,12 @@
+grid_search_7 - 82.31% validation accuracy
+
+Weights: textcnn.pt 
+Test accuracy: 78.26%
+grid_search_36 - 81.82% validation accuracy
+
+Weights: textcnn.pt 
+Test accuracy: 78.13%
+grid_search_19 - 81.33% validation accuracy
+
+Weights: textcnn.pt 
+Test accuracy: 78.87%

@@ -1,0 +1,8 @@
+{
+  "invoice_info": 0,
+  "other": 1,
+  "positions": 2,
+  "receiver": 3,
+  "supplier": 4,
+  "total": 5
+}
