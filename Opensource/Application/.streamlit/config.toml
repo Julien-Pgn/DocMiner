@@ -1,0 +1,16 @@
+[server]
+fileWatcherType = "poll"
+# Ignore problematic modules from file watcher
+folderWatchBlacklist = ["__pycache__", ".git"]
+
+[runner]
+fastReruns = true
+
+[client]
+showErrorDetails = true
+
+[logger]
+level = "error"
+
+[theme]
+primaryColor = "#FF6B35"
