@@ -12,7 +12,10 @@ Ce dépôt contient les outils et notebooks pour l'extraction et la classificati
 - Télécharger le dossier nommé `rvl-cdip.tar.gz`
 - Déziper et transférer le dossier nommé `rvl-cdip` dans le dossier `data` du dépôt.
 
+## Téléchargement des modèles
 
+Les modèles et leurs poids après entrainemenrs étant supérieurs à 25 Mb nous les avons stockés dans un dossier Google drive pour etre téléchargés. 
+**Lien de téléchargement des modèles (VGG16 + CRNN from scratch)** : [modèles](https://drive.google.com/drive/folders/1DGULIfB77Shh8x0PMs5fRNzB0-vb4K1n)
 
 Project Organization
 ------------
