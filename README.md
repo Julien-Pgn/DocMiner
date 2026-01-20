@@ -26,6 +26,7 @@ Project Organization
     ├── data                     <- Télécharger les données comme décrit plus haut (trop lourd pour etre stocké sur GitHub)
     │   ├── rvl-cdip             <- Sous dossier contenant toutes les images de Harley et al., 2015
     │   ├── ocr                  <- Sous dossier contenant toutes les images et leur crop pour le notebook 04_OCR.ipynb
+    │
     ├── notebooks                <- Notebooks Jupyter pour l'analyse et le développement.
     │   ├── 01_preprocessing.ipynb          <- Création du dataset RVL-CDIP et visualisation des données.
     │   ├── 02_training_CNN_VGG16.ipynb     <- Création des datasets train/val/test et entraînement VGG16 pour la classification.
